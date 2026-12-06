@@ -8,7 +8,7 @@
       "preFlight"
     ]
   ],
-  "homepage": "https://preflight3d.com/",
+  "homepage": "https://github.com/oozebot/preFlight",
   "license": "AGPL-3.0-or-later",
   "architecture": {
     "64bit": {
