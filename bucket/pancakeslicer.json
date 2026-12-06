@@ -3,8 +3,8 @@
     "description": "PancakeSlicer is a Self-Hostable Slicer for Non-Planar 3D Printing.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ZimengXiong/PancakeSlicer/releases/download/v0.4.9/PancakeSlicer-0.4.9-win-x64.zip",
-            "hash": "4512dd8a78e055f27463b6820bdd15dbad6530c68850a0eeb5cfb9969bd0a1a3"
+            "url": "https://github.com/ZimengXiong/PancakeSlicer/releases/download/v0.5.12/PancakeSlicer-0.5.12-win-x64.zip",
+            "hash": "95f3b7606d4d41ce2d074f72bf90a9a5588cfb7611d733b7fecea89298fe7f2c"
         }
     },
     "license": "AGPL-3.0-or-later",
@@ -14,7 +14,7 @@
             "PancakeSlicer"
         ]
     ],
-    "version": "0.4.9",
+    "version": "0.5.12",
     "checkver": "github",
     "autoupdate": {
         "architecture": {
